@@ -1,0 +1,40 @@
+# Gradle
+.gradle/
+build/
+app/build/
+
+# Configurazione locale (percorso SDK)
+local.properties
+
+# Android Studio / IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+.navigation/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Output di compilazione e firma
+*.apk
+*.aab
+*.ap_
+*.idsig
+*.dex
+*.class
+*.zip
+releases/
+output.json
+*.jks
+*.keystore
+keystore.properties
+
+# Backup e log
+src-backup-*/
+*.log
+*.prev
+
+# Sistema
+.DS_Store
+Thumbs.db
