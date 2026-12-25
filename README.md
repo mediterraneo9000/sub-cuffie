@@ -6,6 +6,15 @@ Sub Cuffie è un'app Android che pilota un **subwoofer attivo** (per esempio un 
 
 In alternativa all'uscita cablata, la copia per il sub può essere inviata via Wi-Fi a un Huawei Mate 10 Pro che esegue l'app «Sub Ricevitore».
 
+
+## Galleria dal vivo (Toyota C-HR + JBL BassPro Lite)
+
+| Schermata Controllo (v1.62) | Plancia Toyota C-HR (Android Auto + USB-C) | JBL BassPro Lite sottosedile |
+| :---: | :---: | :---: |
+| <img src="docs/sub-cuffie-controllo.jpg" alt="Sub Cuffie v1.62 schermata Controllo" width="240" /> | <img src="docs/toyota-chr-setup.jpg" alt="Setup Toyota C-HR con Android Auto wireless e Sub Cuffie" width="240" /> | <img src="docs/jbl-basspro-lite-sottosedile.jpg" alt="Subwoofer attivo JBL BassPro Lite montato sottosedile" width="320" /> |
+
+- **Breve video dimostrativo in auto:** [demo-in-auto.mp4](https://github.com/mediterraneo9000/sub-cuffie/raw/main/docs/demo-in-auto.mp4)
+
 ## Funzionalità principali (v1.62)
 
 - **Audio a doppio flusso a banda piena.** L'app cattura il mix multimediale (sorgente «Sistema (motore)» tramite il motore di sistema avviato con il Debug wireless, oppure sorgente «Normale» tramite MediaProjection) e ne riproduce una copia sull'uscita del subwoofer, con una riserva di ritardo di 1000 ms. Il filtro passa-basso software del sub è stato rimosso: la copia in cuffia resta il segnale catturato, modificato solo nel volume (`Live.lpOn` è sempre forzato a `false` in `Prefs`). Il taglio delle frequenze resta quindi affidato al filtro del subwoofer stesso. In Bluetooth ad alta qualità (stato 7) l'app può inviare anche una propria copia alle casse dell'auto; in Android Auto (stato 8) musica e navigatore vanno direttamente all'auto e l'app manda solo la copia al sub su USB-C, con uso `USAGE_ALARM` e bassa latenza.
